@@ -1,2 +1,2 @@
 # oldstuff
-A personal archive of old code, forgotten experiments, and projects from years gone by.
+Много всякого кода из прошлого тысячелетия, чтоб не пропал на битом винчестере. Ну и ностальгия догнала, как же ж без этого?
